@@ -1,0 +1,18 @@
+<doctype html>
+    <html>
+        <head>
+            <title>media practice</title>
+        </head>
+        <body>
+            <H1>Technology</H1>
+                <p>Technology is the <b>aplication of knowledge</b> especialy in a reproducable way to address human needs and challenges. The term <b>technology</b> has its roots in the greek word <b>'techne'</b> meaning <mark>art or craft</mark> and <b>'logos'</b> meaning <mark>knowledge or study</mark>. Traditionally, technology can be simple tools such as a hammer to as complex artificial intelligence systems and sophisticated networks of communtictaion.<p>
+                    <h2>Evolution of Technology</h2>
+                    <h3>The stone age</h3>
+                    <p>Technology dates back over <b>3 million years ago</b> to the first tools early humans used for hunting and cutting. These instruments where made by <b>hitting rocks</b></bhitting>. Around 1 million years ago, the control of fire revolutionised survival, providing warmth, protection, and the ability to cook food  
+                        <img src = "Stone age tools.webp" alt = "photo">
+                    <h2>20th Century Advancements</h2>
+                    <p>The 20th century witnessed rapid technological growth with innovations in electricity, telecommunications, automobiles, aviation, computing, and medicine. The development of the internet and digital computers fundamentally changed how information is created, shared, and used, influencing almost every aspect of daily life.</p>
+                    <img src = "Modern technology.jpg" alt = "photo">
+                    <p>To know more, watch this video<iframe width="560" height="315" src="https://www.youtube.com/embed/JJBuX54sG7g?si=LZBJxhTk-OUrWKU0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </body>
+    </html>
